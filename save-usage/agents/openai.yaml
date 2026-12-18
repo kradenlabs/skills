@@ -1,0 +1,3 @@
+interface:
+  display_name: "Save Usage"
+  short_description: "Trim redundant work on selected Astra and Sol models"
